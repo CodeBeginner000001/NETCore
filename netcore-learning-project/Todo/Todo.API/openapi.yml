@@ -1,0 +1,100 @@
+openapi: 3.0.4
+info:
+  title: Todo API
+  version: 1.0.0
+
+paths:
+  /api/todos:
+    get:
+      summary: Get all todos
+      operationId: getAll
+      responses:
+        '200':
+          description: List of todos
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/TodoItem'
+
+    post:
+      summary: Create a todo
+      operationId: create
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/TodoItem'
+      responses:
+        '201':
+          description: Created
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/TodoItem'
+
+  /api/todos/{id}:
+    get:
+      summary: Get todo by ID
+      operationId: getById
+      parameters:
+        - $ref: '#/components/parameters/id'
+      responses:
+        '200':
+          description: Todo found
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/TodoItem'
+        '404':
+          description: Not found
+
+    put:
+      summary: Update a todo
+      operationId: update
+      parameters:
+        - $ref: '#/components/parameters/id'
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/TodoItem'
+      responses:
+        '204':
+          description: Updated
+        '400':
+          description: ID mismatch
+
+    delete:
+      summary: Delete a todo
+      operationId: delete
+      parameters:
+        - $ref: '#/components/parameters/id'
+      responses:
+        '204':
+          description: Deleted
+
+components:
+  parameters:
+    id:
+      name: id
+      in: path
+      required: true
+      schema:
+        type: integer
+
+  schemas:
+    TodoItem:
+      type: object
+      properties:
+        id:
+          type: integer
+        title:
+          type: string
+        isCompleted:
+          type: boolean
+      required:
+        - title

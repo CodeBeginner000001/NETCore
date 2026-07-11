@@ -1,0 +1,14 @@
+/Users/ashugoyal/Desktop/NetCore learning/bin/Debug/net10.0/NetCore learning
+/Users/ashugoyal/Desktop/NetCore learning/bin/Debug/net10.0/NetCore learning.deps.json
+/Users/ashugoyal/Desktop/NetCore learning/bin/Debug/net10.0/NetCore learning.runtimeconfig.json
+/Users/ashugoyal/Desktop/NetCore learning/bin/Debug/net10.0/NetCore learning.dll
+/Users/ashugoyal/Desktop/NetCore learning/bin/Debug/net10.0/NetCore learning.pdb
+/Users/ashugoyal/Desktop/NetCore learning/obj/Debug/net10.0/NetCore learning.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ashugoyal/Desktop/NetCore learning/obj/Debug/net10.0/NetCore learning.AssemblyInfoInputs.cache
+/Users/ashugoyal/Desktop/NetCore learning/obj/Debug/net10.0/NetCore learning.AssemblyInfo.cs
+/Users/ashugoyal/Desktop/NetCore learning/obj/Debug/net10.0/NetCore learning.csproj.CoreCompileInputs.cache
+/Users/ashugoyal/Desktop/NetCore learning/obj/Debug/net10.0/NetCore learning.dll
+/Users/ashugoyal/Desktop/NetCore learning/obj/Debug/net10.0/refint/NetCore learning.dll
+/Users/ashugoyal/Desktop/NetCore learning/obj/Debug/net10.0/NetCore learning.pdb
+/Users/ashugoyal/Desktop/NetCore learning/obj/Debug/net10.0/NetCore learning.genruntimeconfig.cache
+/Users/ashugoyal/Desktop/NetCore learning/obj/Debug/net10.0/ref/NetCore learning.dll
